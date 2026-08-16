@@ -1,0 +1,139 @@
+
+===== Dataset: cifar10 =====
+Epoch 1: Loss=1.8901, Acc=39.30%, TrainTime=25.12s, InferTime=2.10s
+Epoch 2: Loss=1.6391, Acc=44.10%, TrainTime=25.09s, InferTime=2.35s
+Epoch 3: Loss=1.5217, Acc=48.25%, TrainTime=24.93s, InferTime=2.02s
+Epoch 4: Loss=1.4511, Acc=49.39%, TrainTime=23.80s, InferTime=2.04s
+Epoch 5: Loss=1.4035, Acc=51.70%, TrainTime=23.92s, InferTime=2.05s
+Epoch 6: Loss=1.3532, Acc=51.18%, TrainTime=23.79s, InferTime=2.00s
+Epoch 7: Loss=1.3203, Acc=53.26%, TrainTime=24.32s, InferTime=2.07s
+Epoch 8: Loss=1.2839, Acc=53.45%, TrainTime=25.04s, InferTime=2.15s
+Epoch 9: Loss=1.2492, Acc=54.76%, TrainTime=24.87s, InferTime=2.14s
+Epoch 10: Loss=1.2206, Acc=54.32%, TrainTime=24.93s, InferTime=2.18s
+Epoch 11: Loss=1.1966, Acc=55.65%, TrainTime=25.06s, InferTime=2.32s
+Epoch 12: Loss=1.1685, Acc=55.79%, TrainTime=25.07s, InferTime=2.16s
+Epoch 13: Loss=1.1510, Acc=56.68%, TrainTime=24.99s, InferTime=2.14s
+Epoch 14: Loss=1.1243, Acc=57.28%, TrainTime=24.99s, InferTime=2.24s
+Epoch 15: Loss=1.1016, Acc=57.86%, TrainTime=25.57s, InferTime=2.21s
+Epoch 16: Loss=1.0791, Acc=57.50%, TrainTime=24.81s, InferTime=2.09s
+Epoch 17: Loss=1.0613, Acc=57.79%, TrainTime=25.26s, InferTime=2.25s
+Epoch 18: Loss=1.0388, Acc=58.95%, TrainTime=25.48s, InferTime=2.20s
+Epoch 19: Loss=1.0243, Acc=58.91%, TrainTime=24.59s, InferTime=2.26s
+Epoch 20: Loss=1.0015, Acc=59.54%, TrainTime=24.78s, InferTime=2.21s
+Epoch 21: Loss=0.9880, Acc=58.93%, TrainTime=24.89s, InferTime=2.13s
+Epoch 22: Loss=0.9675, Acc=58.94%, TrainTime=24.68s, InferTime=2.11s
+Epoch 23: Loss=0.9516, Acc=58.99%, TrainTime=25.20s, InferTime=2.21s
+Epoch 24: Loss=0.9297, Acc=59.73%, TrainTime=25.47s, InferTime=2.21s
+Epoch 25: Loss=0.9157, Acc=58.35%, TrainTime=24.72s, InferTime=2.15s
+Epoch 26: Loss=0.9021, Acc=59.42%, TrainTime=24.53s, InferTime=2.16s
+Epoch 27: Loss=0.8858, Acc=58.47%, TrainTime=24.70s, InferTime=2.31s
+Epoch 28: Loss=0.8660, Acc=59.64%, TrainTime=24.95s, InferTime=2.17s
+Epoch 29: Loss=0.8500, Acc=59.56%, TrainTime=23.92s, InferTime=2.04s
+Epoch 30: Loss=0.8403, Acc=59.63%, TrainTime=24.52s, InferTime=2.06s
+
+===== Dataset: cifar100 =====
+Epoch 1: Loss=4.0488, Acc=12.12%, TrainTime=24.72s, InferTime=2.07s
+Epoch 2: Loss=3.6008, Acc=15.86%, TrainTime=24.38s, InferTime=2.16s
+Epoch 3: Loss=3.3722, Acc=19.60%, TrainTime=24.71s, InferTime=2.21s
+Epoch 4: Loss=3.2336, Acc=21.78%, TrainTime=24.44s, InferTime=2.04s
+Epoch 5: Loss=3.1260, Acc=23.69%, TrainTime=24.21s, InferTime=2.10s
+Epoch 6: Loss=3.0414, Acc=24.49%, TrainTime=24.55s, InferTime=2.21s
+Epoch 7: Loss=2.9697, Acc=26.32%, TrainTime=25.18s, InferTime=2.10s
+Epoch 8: Loss=2.8972, Acc=26.82%, TrainTime=24.82s, InferTime=2.11s
+Epoch 9: Loss=2.8403, Acc=27.35%, TrainTime=24.32s, InferTime=2.09s
+Epoch 10: Loss=2.7838, Acc=28.27%, TrainTime=24.71s, InferTime=2.12s
+Epoch 11: Loss=2.7320, Acc=29.42%, TrainTime=24.53s, InferTime=2.12s
+Epoch 12: Loss=2.6875, Acc=29.35%, TrainTime=24.90s, InferTime=2.08s
+Epoch 13: Loss=2.6371, Acc=30.09%, TrainTime=24.45s, InferTime=2.06s
+Epoch 14: Loss=2.5973, Acc=29.99%, TrainTime=24.40s, InferTime=2.09s
+Epoch 15: Loss=2.5494, Acc=30.25%, TrainTime=25.18s, InferTime=2.18s
+Epoch 16: Loss=2.5102, Acc=31.47%, TrainTime=24.94s, InferTime=2.09s
+Epoch 17: Loss=2.4703, Acc=31.58%, TrainTime=25.18s, InferTime=2.31s
+Epoch 18: Loss=2.4347, Acc=31.74%, TrainTime=25.27s, InferTime=2.12s
+Epoch 19: Loss=2.3992, Acc=32.18%, TrainTime=24.52s, InferTime=2.15s
+Epoch 20: Loss=2.3627, Acc=32.39%, TrainTime=24.80s, InferTime=2.20s
+Epoch 21: Loss=2.3316, Acc=32.18%, TrainTime=24.94s, InferTime=2.40s
+Epoch 22: Loss=2.2963, Acc=31.88%, TrainTime=25.66s, InferTime=2.06s
+Epoch 23: Loss=2.2623, Acc=32.48%, TrainTime=24.08s, InferTime=2.10s
+Epoch 24: Loss=2.2312, Acc=32.60%, TrainTime=24.03s, InferTime=2.06s
+Epoch 25: Loss=2.2044, Acc=32.50%, TrainTime=24.14s, InferTime=2.07s
+Epoch 26: Loss=2.1691, Acc=32.40%, TrainTime=24.18s, InferTime=2.05s
+Epoch 27: Loss=2.1370, Acc=33.66%, TrainTime=24.02s, InferTime=2.09s
+Epoch 28: Loss=2.1063, Acc=33.57%, TrainTime=24.12s, InferTime=2.06s
+Epoch 29: Loss=2.0735, Acc=32.75%, TrainTime=23.97s, InferTime=2.08s
+Epoch 30: Loss=2.0533, Acc=33.52%, TrainTime=24.10s, InferTime=2.09s
+
+===== Dataset: mnist =====
+Epoch 1: Loss=0.9088, Acc=90.57%, TrainTime=21.04s, InferTime=1.54s
+Epoch 2: Loss=0.2780, Acc=93.84%, TrainTime=20.87s, InferTime=1.55s
+Epoch 3: Loss=0.1950, Acc=94.65%, TrainTime=20.88s, InferTime=1.58s
+Epoch 4: Loss=0.1602, Acc=95.83%, TrainTime=20.96s, InferTime=1.53s
+Epoch 5: Loss=0.1351, Acc=96.17%, TrainTime=20.80s, InferTime=1.53s
+Epoch 6: Loss=0.1242, Acc=96.42%, TrainTime=20.94s, InferTime=1.55s
+Epoch 7: Loss=0.1103, Acc=96.67%, TrainTime=20.96s, InferTime=1.58s
+Epoch 8: Loss=0.0982, Acc=96.84%, TrainTime=21.36s, InferTime=1.55s
+Epoch 9: Loss=0.0920, Acc=97.07%, TrainTime=21.46s, InferTime=1.57s
+Epoch 10: Loss=0.0833, Acc=96.58%, TrainTime=21.30s, InferTime=1.58s
+Epoch 11: Loss=0.0783, Acc=97.66%, TrainTime=21.81s, InferTime=1.64s
+Epoch 12: Loss=0.0705, Acc=97.65%, TrainTime=21.60s, InferTime=1.57s
+Epoch 13: Loss=0.0662, Acc=97.44%, TrainTime=21.33s, InferTime=1.57s
+Epoch 14: Loss=0.0623, Acc=97.68%, TrainTime=21.16s, InferTime=1.56s
+Epoch 15: Loss=0.0595, Acc=97.37%, TrainTime=21.38s, InferTime=1.56s
+Epoch 16: Loss=0.0560, Acc=97.85%, TrainTime=21.15s, InferTime=1.61s
+Epoch 17: Loss=0.0526, Acc=97.84%, TrainTime=21.14s, InferTime=1.53s
+Epoch 18: Loss=0.0484, Acc=97.76%, TrainTime=20.93s, InferTime=1.54s
+Epoch 19: Loss=0.0473, Acc=98.03%, TrainTime=21.14s, InferTime=1.56s
+Epoch 20: Loss=0.0446, Acc=97.46%, TrainTime=21.95s, InferTime=1.60s
+Epoch 21: Loss=0.0465, Acc=97.99%, TrainTime=21.35s, InferTime=1.53s
+Epoch 22: Loss=0.0433, Acc=98.08%, TrainTime=21.08s, InferTime=1.56s
+Epoch 23: Loss=0.0396, Acc=97.92%, TrainTime=21.43s, InferTime=1.62s
+Epoch 24: Loss=0.0360, Acc=98.04%, TrainTime=21.53s, InferTime=1.55s
+Epoch 25: Loss=0.0364, Acc=98.02%, TrainTime=20.99s, InferTime=1.59s
+Epoch 26: Loss=0.0384, Acc=98.09%, TrainTime=21.09s, InferTime=1.54s
+Epoch 27: Loss=0.0334, Acc=98.04%, TrainTime=21.21s, InferTime=1.58s
+Epoch 28: Loss=0.0324, Acc=98.11%, TrainTime=21.33s, InferTime=1.64s
+Epoch 29: Loss=0.0328, Acc=98.06%, TrainTime=20.93s, InferTime=1.52s
+Epoch 30: Loss=0.0294, Acc=97.96%, TrainTime=20.95s, InferTime=1.54s
+
+===== Dataset: fashion_mnist =====
+Epoch 1: Loss=0.9715, Acc=79.32%, TrainTime=21.40s, InferTime=1.60s
+Epoch 2: Loss=0.5412, Acc=81.49%, TrainTime=21.67s, InferTime=1.65s
+Epoch 3: Loss=0.4787, Acc=82.95%, TrainTime=21.71s, InferTime=1.58s
+Epoch 4: Loss=0.4478, Acc=83.65%, TrainTime=21.62s, InferTime=1.62s
+Epoch 5: Loss=0.4284, Acc=84.04%, TrainTime=21.73s, InferTime=1.60s
+Epoch 6: Loss=0.4155, Acc=83.82%, TrainTime=21.62s, InferTime=1.72s
+Epoch 7: Loss=0.4010, Acc=84.94%, TrainTime=21.58s, InferTime=1.58s
+Epoch 8: Loss=0.3885, Acc=84.48%, TrainTime=21.12s, InferTime=1.58s
+Epoch 9: Loss=0.3794, Acc=85.79%, TrainTime=22.57s, InferTime=1.73s
+Epoch 10: Loss=0.3679, Acc=85.92%, TrainTime=22.12s, InferTime=1.62s
+Epoch 11: Loss=0.3595, Acc=86.24%, TrainTime=21.89s, InferTime=1.57s
+Epoch 12: Loss=0.3528, Acc=86.21%, TrainTime=21.65s, InferTime=1.59s
+Epoch 13: Loss=0.3443, Acc=86.29%, TrainTime=21.35s, InferTime=1.57s
+Epoch 14: Loss=0.3410, Acc=86.57%, TrainTime=21.56s, InferTime=1.75s
+Epoch 15: Loss=0.3314, Acc=86.44%, TrainTime=22.31s, InferTime=1.64s
+Epoch 16: Loss=0.3301, Acc=86.26%, TrainTime=22.05s, InferTime=1.66s
+Epoch 17: Loss=0.3219, Acc=86.90%, TrainTime=21.29s, InferTime=1.57s
+Epoch 18: Loss=0.3197, Acc=86.67%, TrainTime=21.56s, InferTime=1.58s
+Epoch 19: Loss=0.3130, Acc=86.13%, TrainTime=21.70s, InferTime=1.62s
+Epoch 20: Loss=0.3115, Acc=87.29%, TrainTime=21.58s, InferTime=1.73s
+Epoch 21: Loss=0.3056, Acc=86.84%, TrainTime=21.58s, InferTime=1.78s
+Epoch 22: Loss=0.3006, Acc=87.37%, TrainTime=21.28s, InferTime=1.58s
+Epoch 23: Loss=0.2975, Acc=87.65%, TrainTime=21.63s, InferTime=1.70s
+Epoch 24: Loss=0.2931, Acc=86.95%, TrainTime=22.18s, InferTime=1.84s
+Epoch 25: Loss=0.2909, Acc=87.74%, TrainTime=21.50s, InferTime=1.58s
+Epoch 26: Loss=0.2878, Acc=87.55%, TrainTime=21.09s, InferTime=1.59s
+Epoch 27: Loss=0.2825, Acc=87.97%, TrainTime=21.45s, InferTime=1.63s
+Epoch 28: Loss=0.2808, Acc=88.01%, TrainTime=21.49s, InferTime=1.57s
+Epoch 29: Loss=0.2765, Acc=87.79%, TrainTime=21.47s, InferTime=1.65s
+Epoch 30: Loss=0.2744, Acc=87.72%, TrainTime=21.55s, InferTime=1.58s
+
+
+===== Summary =====
+
+cifar10: AvgTrain=24.80s, AvgInfer=2.16s, BestAcc=59.73%, BestEpoch=24
+cifar100: AvgTrain=24.58s, AvgInfer=2.12s, BestAcc=33.66%, BestEpoch=27
+mnist: AvgTrain=21.20s, AvgInfer=1.57s, BestAcc=98.11%, BestEpoch=28
+fashion_mnist: AvgTrain=21.64s, AvgInfer=1.64s, BestAcc=88.01%, BestEpoch=28
+
+----- Overall -----
+Overall AvgTrain=23.06s, Overall AvgInfer=1.87s
